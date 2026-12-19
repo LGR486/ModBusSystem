@@ -5,6 +5,7 @@
 > 配套测试工具：
 > - C# 报文抓取调试模块（内置 Stream 拦截、TCP 粘包解析、彩色 TX/RX 日志）
 > - Python + PyQt5 Modbus TCP Slave 仿真器（支持正弦波/噪声/阶跃波形注入）
+> - 仿真器测试工具网址：[https://](https://github.com/LGR486/PySlave)
 
 ## 📌 功能特性
 
